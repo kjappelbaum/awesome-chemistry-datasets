@@ -18,6 +18,7 @@ Contributions are very welcome—please follow the [guidelines](CONTRIBUTING.md)
 - [Reactions and high-throughput screening](#reactions-and-high-throughput-screening)
 - [Electronic laboratory notebooks](#electronic-laboratory-notebooks)
 - [Materials and solid state](#materials-and-solid-state)
+- [Related resources and tools](#related-resources-and-tools)
 - [Related lists](#related-lists)
 
 ## Text and literature
@@ -159,6 +160,11 @@ Contributions are very welcome—please follow the [guidelines](CONTRIBUTING.md)
 - [Digital Hydrogen Platform (DigHyd)](https://www.dighyd.org/): human-validated experimental hydrogen-storage data extracted from more than 4,000 literature sources, with more than 30,000 entries. License not stated.
 - [Materials Project](https://docs.materialsproject.org/downloading-data/how-do-i-download-the-materials-project-database): computed inorganic materials and molecular properties, structures, provenance, and contributed experimental data available through an API and open-data snapshots; an API key is required for the main API.
 - [NOMAD](https://nomad-lab.eu/nomad-lab/): FAIR repository and archive for raw and normalized computational materials-science data with APIs and metadata-based search. Published data are available under CC BY 4.0.
+
+## Related resources and tools
+
+- [clinicaltrials-gov-biotech-studies-mcp](https://github.com/theluckystrike/clinicaltrials-gov-biotech-studies-mcp): open-source MCP server exposing structured ClinicalTrials.gov v2 study protocols, interventions, sponsors, and outcomes for AI agents. Hosted keyless endpoint at `https://clinicaltrials-gov-biotech-studies-mcp.lipmichal.workers.dev/mcp`. License: MIT (underlying ClinicalTrials.gov data is U.S. public domain).
+- [fda-drug-device-recalls-openfda-mcp](https://github.com/theluckystrike/fda-drug-device-recalls-openfda-mcp): open-source MCP server exposing openFDA drug and device recall enforcement reports for AI agents. Hosted keyless endpoint at `https://fda-drug-device-recalls-openfda-mcp.lipmichal.workers.dev/mcp`. License: MIT (underlying openFDA data is CC0 1.0).
 
 ## Related lists
 
