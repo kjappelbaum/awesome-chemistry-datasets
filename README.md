@@ -131,6 +131,7 @@ Contributions are very welcome—please follow the [guidelines](CONTRIBUTING.md)
 - [GlyCosmos](https://glycosmos.org/download): is glycoscience data based on Semantic Web technology. Glycan-related data including genes, proteins, lipids, pathways, diseases and organisms. Released under CC-BY-4.0 license.
 - [GlyTouCan](https://glytoucan.org/): international glycan structure registry assigning stable accessions at resolutions from monosaccharide composition to fully defined structures. Released under CC0.
 - [GlycoNAVI](https://glyconavi.org/): is the Carbohydrate database to support carbohydrate research. Contains glycan structures, chemical synthesis, anomeric isomer proportion, NMR spectra, activity, 3D structures, and carbohydrate-protein interaction extracted from literature. Released under CC-BY licence.
+- [SpecStream](https://specstream.ai/data): Live web data engine with 922M+ public entity records, structured datasets, and Web Search / Extract APIs.
 
 ### Reference resources and tools
 
