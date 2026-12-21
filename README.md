@@ -54,7 +54,8 @@ Contributions are very welcome—please follow the [guidelines](CONTRIBUTING.md)
 - [nmrshiftdb2](https://nmrshiftdb.nmr.uni-koeln.de/): is database for organic structures and their nuclear magnetic resonance (NMR) spectra. 
 - [PubChem](https://pubchem.ncbi.nlm.nih.gov/docs/downloads): chemical structures, identifiers, properties, substances, assays, and cross-references available through APIs and bulk FTP downloads; licensing can vary with the original depositor.
 - [RCSB PDB](https://www.rcsb.org): experimentally determined 3D structures of proteins, nucleic acids, and complexes, released under CC0.
-- [zinc20](https://files.docking.org/zinc20-ML/): ZINC20 library prepared for Deep Docking-accelerated virtual screening
+- [Research Peptide Reference](https://doi.org/10.5281/zenodo.25322618): Reference table of 61 research peptides and related compounds with names, molecular formulas, CAS numbers (check digits verified), recomputed average molecular weights and category labels. Access: CSV and JSON files (Zenodo; mirrors on GitHub, Hugging Face and Kaggle). Identifiers: CAS RN, DOI. License: CC BY 4.0. Compiled by OmicPeptide, a research-peptide supplier (disclosed in the README); no prices or product data.
+-  [zinc20](https://files.docking.org/zinc20-ML/): ZINC20 library prepared for Deep Docking-accelerated virtual screening
 - [zinc22](https://cartblanche22.docking.org/): commercially-available compounds for virtual screening
 
 ## Molecular activity and benchmarks
